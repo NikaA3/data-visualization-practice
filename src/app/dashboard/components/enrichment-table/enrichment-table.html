@@ -1,0 +1,22 @@
+<table class="enrichment-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Original</th>
+      <th>Enriched</th>
+      <th>Confidence</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (row of data(); track row.id) {
+    <tr [class]="row.status">
+      <td>{{ row.id }}</td>
+      <td>{{ row.original }}</td>
+      <td>{{ row.enriched || "—" }}</td>
+      <td>{{ row.confidence ? row.confidence + "%" : "—" }}</td>
+      <td class="status">{{ row.status | titlecase }}</td>
+    </tr>
+    }
+  </tbody>
+</table>

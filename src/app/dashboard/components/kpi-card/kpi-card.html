@@ -1,0 +1,9 @@
+<div class="kpi-card" [ngClass]="changeClass()">
+  <div class="kpi-title">{{ title() }}</div>
+  <div class="kpi-value">{{ value() | number }}</div>
+  <div class="kpi-change">
+    <span [class.up]="change() > 0" [class.down]="change() < 0">
+      {{ formatedChange() }}
+    </span>
+  </div>
+</div>

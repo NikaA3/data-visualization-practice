@@ -1,0 +1,19 @@
+.dashboard-container {
+  display: grid;
+  gap: 1rem;
+}
+
+.kpi-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.charts {
+  display: flex;
+  gap: 2rem;
+}
+
+.table {
+  margin-top: 2rem;
+}

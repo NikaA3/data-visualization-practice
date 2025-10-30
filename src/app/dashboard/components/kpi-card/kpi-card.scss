@@ -1,0 +1,35 @@
+.kpi-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+
+  .kpi-title {
+    font-size: 14px;
+    color: #888;
+  }
+
+  .kpi-value {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 4px 0;
+  }
+
+  .kpi-change {
+    font-size: 13px;
+  }
+
+  &.positive .kpi-change {
+    color: #2e7d32;
+  }
+
+  &.negative .kpi-change {
+    color: #c62828;
+  }
+}
