@@ -1,12 +1,27 @@
-# DataProject
+# Angular Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.4.
+A lightweight and modern Angular dashboard application showcasing reactive data visualization using Chart.js, Angular Signals, and a clean modular component structure.
+
+## Features
+
+Angular standalone components with Signals API
+
+Dynamic charts using Chart.js (line and pie examples)
+
+KPI cards showing key performance indicators (growth, changes, etc.)
+
+Modular dashboard layout for scalability
+
+Responsive SCSS styling optimized for desktop and tablet
+
+Mock data service simulating backend data streams
 
 ## Development server
 
 To start a local development server, run:
 
 ```bash
+npm install
 ng serve
 ```
 
@@ -38,7 +53,7 @@ This will compile your project and store the build artifacts in the `dist/` dire
 
 ## Running unit tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Currently, no unit tests implemented
 
 ```bash
 ng test
